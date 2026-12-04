@@ -26,7 +26,7 @@ import java.util.List;
 public class PlacesService {
 
     private static final String BASE_URL =
-            "https://maps.googleapis.com/maps/api/place/nearbysearch/json";
+            "https://places.googleapis.com/v1/places:searchNearby";
     private static final int    TIMEOUT_SECONDS = 10;
     private static final int    DEFAULT_RADIUS  = 2000; // metres
 
